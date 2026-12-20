@@ -2,10 +2,60 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ravanabackup.github.io/songrss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T13:52:37.101Z</updated>
+    <updated>2026-12-20T18:00:30.671Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ravanabackup.github.io/songrss/index.html"/>
     <link rel="self" href="https://ravanabackup.github.io/songrss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Told Short Film 💕]]></title>
+        <id>https://www.youtube.com/shorts/SCG3ifGYL9c</id>
+        <link href="https://www.youtube.com/shorts/SCG3ifGYL9c"/>
+        <updated>2026-12-20T15:45:42.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
+        <author>
+            <name>Muzik247</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Paadidam Sthothra  |പാടിടാം സ്തോത്രസംഗീതം |Christian devotional song Malayalam |]]></title>
+        <id>https://www.youtube.com/shorts/wf_icZedo-U</id>
+        <link href="https://www.youtube.com/shorts/wf_icZedo-U"/>
+        <updated>2026-12-20T15:30:18.000Z</updated>
+        <summary type="html"><![CDATA[Paadidam Sthothrasangeetham | Christian devotional song Malayalam | Reshma Elizabeth Alex | Music Spread | Maramon Convention 2008  #malayalamchristiansongs ...]]></summary>
+        <author>
+            <name>Music Spread</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[മന്ദസമീരനിൽ | Chattakari | K. J. Yesudas | Vayalar Ramavarma | Romantic Song]]></title>
+        <id>https://www.youtube.com/shorts/ffz-ThKMURM</id>
+        <link href="https://www.youtube.com/shorts/ffz-ThKMURM"/>
+        <updated>2026-12-20T14:30:36.000Z</updated>
+        <summary type="html"><![CDATA[Presenting Mandasameeranil Video Song From Chattakari Malayalam MovieSinger :   K.J.YesudasMovie :   ChattakariDirector:  K.S.Sethumadhavan Lyrics  :   Vayal...]]></summary>
+        <author>
+            <name>Sree Movies Music</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Christmas Daily Message 2026 | Rev.Shibin Sisumani | Malayalam Christmas Shorts]]></title>
+        <id>https://www.youtube.com/shorts/LfRNswr4U90</id>
+        <link href="https://www.youtube.com/shorts/LfRNswr4U90"/>
+        <updated>2026-12-20T14:30:18.000Z</updated>
+        <summary type="html"><![CDATA[As we prepare to celebrate the birth of Jesus Christ, take a moment every day to reflect on the true meaning of Christmas through these inspiring Christian m...]]></summary>
+        <author>
+            <name>Music Spread</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Interview Rev. Dr. Mothy Varkey with  Roy Puthur l Podcast | Malayalam Christian Songs l]]></title>
+        <id>https://www.youtube.com/shorts/3iSLoJAN9SQ</id>
+        <link href="https://www.youtube.com/shorts/3iSLoJAN9SQ"/>
+        <updated>2026-12-20T14:30:17.000Z</updated>
+        <summary type="html"><![CDATA[This program discovers the inspiring life journey of Roy Puthur, a renowned singer known for his beautiful Malayalam Christian devotional songs and  liturgic...]]></summary>
+        <author>
+            <name>Music Spread</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Enthellam Vannalum Karthavin | Mosha Valsalam |Christian Devotional Song]]></title>
         <id>https://www.youtube.com/shorts/oDZ3BJWYa3s</id>
@@ -11527,34 +11577,6 @@
         <updated>2026-11-21T06:16:26.000Z</updated>
         <author>
             <name>MILLENNIUM MUSIC HUB</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Yathra Pokunnu | Swapna Sanchari | Madhu Balakrishnan | Jayaram | Rafeeque Ahammed | M Jayachandran]]></title>
-        <id>https://www.youtube.com/watch?v=SDbfLaPmvVk</id>
-        <link href="https://www.youtube.com/watch?v=SDbfLaPmvVk"/>
-        <updated>2026-11-21T05:30:15.000Z</updated>
-        <author>
-            <name>Manorama Music Songs</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[🔴 ( LIVE ) Start Your Day With Jesus 🕊️ 2026 Christian Morning Music: Protection & Peace]]></title>
-        <id>https://www.youtube.com/watch?v=01yCJfyVoHk</id>
-        <link href="https://www.youtube.com/watch?v=01yCJfyVoHk"/>
-        <updated>2026-11-21T02:31:47.000Z</updated>
-        <author>
-            <name>Music Shack Christian Devotional Songs</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Parisudhan Mahonnathadevan | Shorts #manoramamusic #shortvideo]]></title>
-        <id>https://www.youtube.com/shorts/5D_0p2H9bP0</id>
-        <link href="https://www.youtube.com/shorts/5D_0p2H9bP0"/>
-        <updated>2026-11-21T02:00:17.000Z</updated>
-        <summary type="html"><![CDATA[Manorama Christian Malayalam | Parisudhan Mahonnathadevan | Shorts #manoramamusic #shortvideo]]></summary>
-        <author>
-            <name>Miraculous Melodies Manorama Music</name>
         </author>
     </entry>
 </feed>
